@@ -1,14 +1,13 @@
 # RuangSesi — Rilis Resmi
 
-Semua akun AI Anda, rapi dalam satu ruang.
+Semua akun Muse Anda, rapi dalam satu ruang.
 
 Repo ini khusus file rilis resmi RuangSesi dan manifest update
 (`update.json`) yang dibaca aplikasi saat Anda menekan Cek update.
 Kode sumber RuangSesi tidak ada di repo ini.
 
 RuangSesi adalah aplikasi pihak ketiga multi-akun Muse untuk
-Android, PC Windows, dan extension browser pendamping. Bukan
-aplikasi resmi Muse/Meta.
+Android dan PC Windows. Bukan aplikasi resmi Muse/Meta.
 
 ## Gratis dan Founder
 
@@ -24,28 +23,37 @@ File aplikasi yang sama dipakai Gratis dan Pro; yang membedakan
 kode lisensi yang Anda aktifkan di dalam aplikasi. Pembeli Founder
 tetap menerima file lewat Lynk.
 
-## Update
+## Update dan pemasangan
 
 Aplikasi memeriksa `update.json` di repo ini, mengunduh file
 rilisnya, dan memverifikasi SHA-256 sebelum dipasang. Di Android,
 paket, versi yang lebih baru, dan tanda tangan yang sama juga
 diperiksa sebelum pemasang sistem Android berjalan; konfirmasi
-sistem Android tetap muncul. Di PC, file ZIP terverifikasi
+sistem Android tetap muncul. Karena dipasang dari luar Play
+Store, Android dapat menampilkan peringatan Play Protect; pilih
+**Tetap instal** untuk melanjutkan. Di PC, file ZIP terverifikasi
 diunduh ke folder Downloads untuk Anda ekstrak menimpa sesudah
-aplikasi ditutup, akun dan lisensi tetap utuh. Windows bisa
+aplikasi ditutup, akun dan lisensi tetap utuh. Windows dapat
 menampilkan peringatan SmartScreen karena aplikasi PC belum
-ditandatangani sertifikat berbayar.
+ditandatangani sertifikat berbayar; pilih **More info**, lalu
+**Run anyway** untuk melanjutkan.
 
-## Terus terang
+## Brankas API key dan keamanan
 
-- Ringkasan Gemini dengan API key sudah teruji kunci asli di
-  Android. OpenAI dan ElevenLabs belum teruji kunci asli.
-  Simular dan InstaBox baru bisa disimpan di brankas, belum
-  terintegrasi.
-- Tidak ada VPN bawaan, SOCKS5, atau proxy per akun. IP hanya
-  status terbaca dari cek manual yang Anda tekan sendiri.
+- Brankas API key menyimpan kunci Anda sendiri terenkripsi di
+  perangkat. Integrasi Gemini, OpenAI, dan ElevenLabs memakai
+  kunci Anda untuk ringkasan Meeting dan Paket Lanjut, terjemahan,
+  dan voice-over, langsung dari aplikasi ke layanan yang Anda
+  pilih. Kunci Simular dan InstaBox juga bisa disimpan di
+  brankas yang sama. Biaya pemakaian kunci ditanggung pemilik
+  kunci sesuai tarif layanan masing-masing.
+- RuangSesi fokus mengurus akun dan sesi Anda, jadi tidak
+  membawa VPN, SOCKS5, atau proxy per akun. Koneksi mengikuti
+  jaringan yang Anda pakai, dan status IP terbaca dari cek
+  manual yang Anda tekan sendiri.
 - RuangSesi tidak meminta atau menyimpan password Anda; login
-  langsung ke muse.ai lewat HTTPS.
+  langsung ke muse.ai lewat HTTPS, dan sesi akun tersimpan di
+  perangkat Anda sendiri.
 
 Support hanya lewat email supportruangsesi@gmail.com. Jangan
 kirim password, kode OTP, kunci API, atau kode lisensi ke chat
