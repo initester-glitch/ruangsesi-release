@@ -11,6 +11,10 @@ Android dan PC Windows. Bukan aplikasi resmi Muse/Meta.
 
 ## Gratis dan Founder
 
+Unduhan aplikasi PC Windows gratis untuk semua dari repo publik
+ini. Fiturnya mengikuti tier yang Anda pakai, sama seperti di
+Android.
+
 - Gratis: maksimal 2 akun, monitor kuota dan buka akun satu-satu,
   tanpa Meeting, Paket Lanjut, dan Brankas API key.
 - Founder Rp99.000 untuk tahun pertama, bukan selamanya: akun
@@ -19,9 +23,15 @@ Android dan PC Windows. Bukan aplikasi resmi Muse/Meta.
   Sisa slot dicek di halaman order:
   https://lynk.id/ruangsesi/k7xkkd8qey2m
 
-File aplikasi yang sama dipakai Gratis dan Pro; yang membedakan
-kode lisensi yang Anda aktifkan di dalam aplikasi. Pembeli Founder
-tetap menerima file lewat Lynk.
+Satu lisensi Founder berlaku di Android dan PC sekaligus. Tidak
+ada pembelian PC terpisah: file aplikasi yang sama dipakai Gratis
+dan Pro, yang membedakan kode lisensi yang Anda aktifkan di dalam
+aplikasi. Halaman Lynk adalah tempat order lisensinya, bukan
+tempat membeli file PC.
+
+Versi PC masih terus disempurnakan dari pemakaian nyata. Kalau
+menemukan kendala di PC Anda, laporkan ke email support di bawah
+supaya bisa diperbaiki.
 
 ## Update dan pemasangan
 
