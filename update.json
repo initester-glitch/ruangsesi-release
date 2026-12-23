@@ -1,0 +1,12 @@
+{
+  "version": "0.7.42",
+  "versionCode": 57,
+  "notes": "RuangSesi 0.7.42: update dari dalam aplikasi lewat repo rilis resmi, permukaan jualan disamakan. Asset Android menyusul sesudah tes HP.",
+  "assets": {
+    "windows": {
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.42/RuangSesi-0.7.42-win.zip",
+      "sha256": "510185e991278370b1f7e04e6f64ee9e03385136d67786baec08fae52edb6b9a",
+      "size": 111461626
+    }
+  }
+}
