@@ -1,8 +1,13 @@
 {
   "version": "0.7.42",
   "versionCode": 57,
-  "notes": "RuangSesi 0.7.42: update dari dalam aplikasi lewat repo rilis resmi, permukaan jualan disamakan. Asset Android menyusul sesudah tes HP.",
+  "notes": "RuangSesi 0.7.42: unduhan Gratis Android dan PC dari repo rilis resmi. Gratis maks 2 akun; Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.",
   "assets": {
+    "android": {
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.42/RuangSesi-0.7.42.apk",
+      "sha256": "21c93b9264df3007d8cdc931035306f6f527014eaa939660ea0fde17af26ba8b",
+      "size": 1261516
+    },
     "windows": {
       "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.42/RuangSesi-0.7.42-win.zip",
       "sha256": "510185e991278370b1f7e04e6f64ee9e03385136d67786baec08fae52edb6b9a",

@@ -11,9 +11,14 @@ Android dan PC Windows. Bukan aplikasi resmi Muse/Meta.
 
 ## Gratis dan Founder
 
-Unduhan aplikasi PC Windows gratis untuk semua dari repo publik
-ini. Fiturnya mengikuti tier yang Anda pakai, sama seperti di
-Android.
+Unduhan aplikasi Android dan PC Windows gratis untuk semua dari
+repo publik ini. Fiturnya mengikuti tier yang Anda pakai, sama
+di kedua platform.
+
+Unduh langsung versi 0.7.42:
+
+- Android (HP): https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.42/RuangSesi-0.7.42.apk
+- PC Windows: https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.42/RuangSesi-0.7.42-win.zip
 
 - Gratis: maksimal 2 akun, monitor kuota dan buka akun satu-satu,
   tanpa Meeting, Paket Lanjut, dan Brankas API key.
