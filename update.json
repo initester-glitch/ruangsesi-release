@@ -1,17 +1,17 @@
 {
   "assets": {
     "android": {
-      "sha256": "662961a8631a8402009897567644765f43813093c89c4caad0a9bc3766ca8eff",
-      "size": 1259104,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.43/RuangSesi-0.7.43.apk"
+      "sha256": "7d6fdfaf3a02bccd55e22943c897e5b684781a6f06d59df34d9dcda5a45f2b1b",
+      "size": 1277916,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44.apk"
     },
     "windows": {
-      "sha256": "62215c1c590c060468e058978b0b95f38bcdf3b92d1af2f9ad49e8b8b6d7d8e7",
-      "size": 111463714,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.43/RuangSesi-0.7.43-win.zip"
+      "sha256": "6d22b555afa88f58e818834c17170553c90290c1bdc59de5888cda6ef3916eb3",
+      "size": 111470726,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44-win.zip"
     }
   },
-  "notes": "RuangSesi 0.7.43: banyak akun Muse lo, rapi dalam satu ruang. Update Android manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.",
-  "version": "0.7.43",
-  "versionCode": 58
+  "notes": "RuangSesi 0.7.44: pindah akun lebih cepat, upload dan download dari chat lebih rapi dengan nama file asli, file aplikasi Android hanya disimpan ke folder Download sesudah peringatan dan tidak dipasang otomatis. Update manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.",
+  "version": "0.7.44",
+  "versionCode": 59
 }

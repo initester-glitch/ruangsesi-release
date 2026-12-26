@@ -16,10 +16,10 @@ Unduhan aplikasi Android dan PC Windows gratis untuk semua dari
 repo publik ini. Fiturnya mengikuti tier yang Anda pakai, sama
 di kedua platform.
 
-Unduh langsung versi 0.7.43:
+Unduh langsung versi 0.7.44:
 
-- Android (HP): https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.43/RuangSesi-0.7.43.apk
-- PC Windows: https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.43/RuangSesi-0.7.43-win.zip
+- Android (HP): https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44.apk
+- PC Windows: https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44-win.zip
 
 - Gratis: maksimal 2 akun, monitor kuota dan buka akun satu-satu.
   Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.
@@ -34,11 +34,22 @@ dan Pro, yang membedakan kode lisensi yang Anda aktifkan di dalam
 aplikasi. Halaman Lynk adalah tempat order lisensinya, bukan
 tempat membeli file PC.
 
+## Yang baru di 0.7.44
+
+- Pindah akun lebih cepat dengan cache tampilan terbatas, draf dan
+  posisi gulir lebih terjaga.
+- Upload Android lebih lengkap, download dari chat ke folder yang
+  masuk akal dengan nama file asli dipertahankan.
+- File aplikasi Android dari chat bisa disimpan sesudah peringatan
+  dan konfirmasi Anda, hanya ke folder Download. RuangSesi tidak
+  membuka dan tidak memasangnya.
+- Izin Android tetap satu: INTERNET.
+
 ## Update dan pemasangan
 
 Di Android, Cek update hanya membaca nomor versi terbaru dari
 manifest. Versi baru diambil dari halaman unduhan resmi
-https://ruangsesi.vercel.app lalu dipasang menimpa versi
+https://ruangsesi.id lalu dipasang menimpa versi
 sebelumnya; jangan uninstall, akun, sesi, dan lisensi tetap utuh.
 Bila Android meminta pemindaian keamanan, pilih **Pindai
 aplikasi** untuk melanjutkan dari file resmi.
@@ -50,29 +61,12 @@ lisensi tetap utuh. Bila Windows menampilkan SmartScreen, pilih
 **More info**, lalu **Run anyway** untuk melanjutkan dari file
 resmi ini.
 
-SHA-256 versi 0.7.43:
+SHA-256 versi 0.7.44:
 
-- `RuangSesi-0.7.43.apk`:
-  `662961a8631a8402009897567644765f43813093c89c4caad0a9bc3766ca8eff`
-- `RuangSesi-0.7.43-win.zip`:
-  `62215c1c590c060468e058978b0b95f38bcdf3b92d1af2f9ad49e8b8b6d7d8e7`
-
-## Brankas API key dan keamanan
-
-- Brankas API key menyimpan kunci Anda sendiri terenkripsi di
-  perangkat, tampil hanya 4 karakter terakhir. Gemini meringkas
-  Meeting dan Paket Lanjut, ElevenLabs membuat suara, OpenAI
-  meringkas dan menerjemahkan, langsung dari aplikasi ke layanan
-  yang Anda pilih saat tombolnya ditekan. Simular dan InstaBox
-  tersedia di brankas untuk disimpan rapi. Biaya pemakaian kunci
-  memotong akun layanan Anda sendiri.
-- RuangSesi fokus mengurus akun dan sesi Anda, jadi tidak
-  membawa VPN, SOCKS5, atau proxy per akun. Koneksi mengikuti
-  jaringan yang Anda pakai, dan status IP terbaca dari cek
-  manual yang Anda tekan sendiri.
-- RuangSesi tidak meminta atau menyimpan password Anda; login
-  langsung ke muse.ai lewat HTTPS, dan sesi akun tersimpan di
-  perangkat Anda sendiri.
+- `RuangSesi-0.7.44.apk`:
+  `7d6fdfaf3a02bccd55e22943c897e5b684781a6f06d59df34d9dcda5a45f2b1b`
+- `RuangSesi-0.7.44-win.zip`:
+  `6d22b555afa88f58e818834c17170553c90290c1bdc59de5888cda6ef3916eb3`
 
 Support hanya lewat email supportruangsesi@gmail.com. Jangan
 kirim password, kode OTP, kunci API, atau kode lisensi ke chat
