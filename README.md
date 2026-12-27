@@ -16,16 +16,17 @@ Unduhan aplikasi Android dan PC Windows gratis untuk semua dari
 repo publik ini. Fiturnya mengikuti tier yang Anda pakai, sama
 di kedua platform.
 
-Unduh langsung versi 0.7.44:
+Unduh langsung versi 0.7.45:
 
-- Android (HP): https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44.apk
-- PC Windows: https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44-win.zip
+- Android (HP): https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45.apk
+- PC Windows: https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45-win.zip
 
 - Gratis: maksimal 2 akun, monitor kuota dan buka akun satu-satu.
-  Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.
+  Meeting, Kerja Bareng, Paket Lanjut, Brankas API key, dan proxy bawa sendiri untuk Pro/Founder.
 - Founder Rp99.000 untuk tahun pertama: akun tanpa batas,
-  Meeting akun terpilih dalam satu ruang, Paket Lanjut, dan
-  Brankas API key terenkripsi di perangkat Anda. Sisa slot dicek
+  Meeting akun terpilih dalam satu ruang, Kerja Bareng,
+  Paket Lanjut, Brankas API key terenkripsi di perangkat Anda,
+  dan proxy bawa sendiri. Sisa slot dicek
   di halaman order: https://lynk.id/ruangsesi/k7xkkd8qey2m
 
 Satu lisensi Founder berlaku di Android dan PC sekaligus. Tidak
@@ -34,15 +35,21 @@ dan Pro, yang membedakan kode lisensi yang Anda aktifkan di dalam
 aplikasi. Halaman Lynk adalah tempat order lisensinya, bukan
 tempat membeli file PC.
 
-## Yang baru di 0.7.44
+## Yang baru di 0.7.45
 
-- Pindah akun lebih cepat dengan cache tampilan terbatas, draf dan
-  posisi gulir lebih terjaga.
-- Upload Android lebih lengkap, download dari chat ke folder yang
-  masuk akal dengan nama file asli dipertahankan.
-- File aplikasi Android dari chat bisa disimpan sesudah peringatan
-  dan konfirmasi Anda, hanya ke folder Download. RuangSesi tidak
-  membuka dan tidak memasangnya.
+- Kerja Bareng: satu tugas dikerjakan akun pilihan, hasilnya
+  terkumpul di sini. Beda dari Meeting yang buat diskusi.
+  Android maksimal 3 akun, PC maksimal 5 akun, untuk
+  Pro/Founder.
+- Proxy bawa sendiri untuk Pro/Founder: pasang proxy milik
+  Anda sendiri, cek IP dan negara keluarnya sebelum akun
+  dibuka. RuangSesi tidak menyediakan server proxy dan ini
+  bukan VPN bawaan. PC proxy per akun, Android satu proxy
+  aktif mengikuti akun yang dibuka. Kredensial proxy
+  tersimpan terenkripsi di perangkat.
+- Hasil Meeting dan Kerja Bareng bisa digulir penuh, tidak
+  tertutup navigasi bawah, dan bersih dari sisa teks tombol
+  chat.
 - Izin Android tetap satu: INTERNET.
 
 ## Update dan pemasangan
@@ -61,12 +68,12 @@ lisensi tetap utuh. Bila Windows menampilkan SmartScreen, pilih
 **More info**, lalu **Run anyway** untuk melanjutkan dari file
 resmi ini.
 
-SHA-256 versi 0.7.44:
+SHA-256 versi 0.7.45:
 
-- `RuangSesi-0.7.44.apk`:
-  `7d6fdfaf3a02bccd55e22943c897e5b684781a6f06d59df34d9dcda5a45f2b1b`
-- `RuangSesi-0.7.44-win.zip`:
-  `6d22b555afa88f58e818834c17170553c90290c1bdc59de5888cda6ef3916eb3`
+- `RuangSesi-0.7.45.apk`:
+  `957e78cbd230d3d1c22c7b13afaeb931e6577300d8e13a61dc5983b3962f2921`
+- `RuangSesi-0.7.45-win.zip`:
+  `f4a8d361fc1d8fd4ad92add6efad680203f7ff63d68e0572c4a5ea5c9f8f3e8a`
 
 Support hanya lewat email supportruangsesi@gmail.com. Jangan
 kirim password, kode OTP, kunci API, atau kode lisensi ke chat

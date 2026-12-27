@@ -1,17 +1,17 @@
 {
   "assets": {
     "android": {
-      "sha256": "7d6fdfaf3a02bccd55e22943c897e5b684781a6f06d59df34d9dcda5a45f2b1b",
-      "size": 1277916,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44.apk"
+      "sha256": "957e78cbd230d3d1c22c7b13afaeb931e6577300d8e13a61dc5983b3962f2921",
+      "size": 1308876,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45.apk"
     },
     "windows": {
-      "sha256": "6d22b555afa88f58e818834c17170553c90290c1bdc59de5888cda6ef3916eb3",
-      "size": 111470726,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.44/RuangSesi-0.7.44-win.zip"
+      "sha256": "f4a8d361fc1d8fd4ad92add6efad680203f7ff63d68e0572c4a5ea5c9f8f3e8a",
+      "size": 111489007,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45-win.zip"
     }
   },
-  "notes": "RuangSesi 0.7.44: pindah akun lebih cepat, upload dan download dari chat lebih rapi dengan nama file asli, file aplikasi Android hanya disimpan ke folder Download sesudah peringatan dan tidak dipasang otomatis. Update manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Paket Lanjut, dan Brankas API key untuk Pro/Founder.",
-  "version": "0.7.44",
-  "versionCode": 59
+  "notes": "RuangSesi 0.7.45: Kerja Bareng (satu tugas dikerjakan akun pilihan, hasilnya terkumpul di sini) dan proxy bawa sendiri untuk Pro/Founder. RuangSesi tidak menyediakan server proxy, ini bukan VPN bawaan. Hasil Meeting/Kerja Bareng bisa digulir penuh tidak tertutup navigasi bawah. Update manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Kerja Bareng, Paket Lanjut, Brankas API key, dan proxy bawa sendiri untuk Pro/Founder.",
+  "version": "0.7.45",
+  "versionCode": 60
 }
