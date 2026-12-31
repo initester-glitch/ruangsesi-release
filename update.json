@@ -1,17 +1,17 @@
 {
   "assets": {
     "android": {
-      "sha256": "957e78cbd230d3d1c22c7b13afaeb931e6577300d8e13a61dc5983b3962f2921",
-      "size": 1308876,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45.apk"
+      "sha256": "58ca3436fc40edfe0db14367f01b4c2c1f84a43aa8ca048a570f9ca37809111d",
+      "size": 1415092,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.46/RuangSesi-0.7.46.apk"
     },
     "windows": {
-      "sha256": "f4a8d361fc1d8fd4ad92add6efad680203f7ff63d68e0572c4a5ea5c9f8f3e8a",
-      "size": 111489007,
-      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.45/RuangSesi-0.7.45-win.zip"
+      "sha256": "810ab15a5fb5c4f8007206cbbf82d5fff4ec8aeee77edbdd66c1242ffccd7331",
+      "size": 111524590,
+      "url": "https://github.com/initester-glitch/ruangsesi-release/releases/download/v0.7.46/RuangSesi-0.7.46-win.zip"
     }
   },
-  "notes": "RuangSesi 0.7.45: Kerja Bareng (satu tugas dikerjakan akun pilihan, hasilnya terkumpul di sini) dan proxy bawa sendiri untuk Pro/Founder. RuangSesi tidak menyediakan server proxy, ini bukan VPN bawaan. Hasil Meeting/Kerja Bareng bisa digulir penuh tidak tertutup navigasi bawah. Update manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Kerja Bareng, Paket Lanjut, Brankas API key, dan proxy bawa sendiri untuk Pro/Founder.",
-  "version": "0.7.45",
-  "versionCode": 60
+  "notes": "RuangSesi 0.7.46: semua fitur status final bukan beta, Monitor diperbaiki (status Mengecek kuota tidak dobel dan tidak nyangkut, antrean Antre cek kuota, nama utuh, probe kuota maksimal 35 detik per akun), alur lebih praktis satu pintu per fitur tanpa menu dobel, Broadcast satu ketuk dari Beranda, Email Sekali Pakai lewat attachments.email dengan API key milik sendiri, MCP Hub tes handshake asli, Auto Approve hanya prompt aman mati bawaan. Update manual dari halaman unduhan resmi, pasang menimpa jangan uninstall. Gratis maks 2 akun; Meeting, Kerja Bareng, Paket Lanjut, Brankas API key, dan proxy bawa sendiri untuk Pro/Founder.",
+  "version": "0.7.46",
+  "versionCode": 61
 }
