@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/og.png",
+      "destination": "/api/og"
+    }
+  ]
+}
